@@ -13,4 +13,6 @@ Condition de projet : Le premier sprint doit contenir un Login / Register et une
 [BitBucket - Objectifs imposé](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Sprint01RegisterLogin.md)
 
 Les conditions concernant les rendus ou organisation se trouvent dans ce [lien](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Kickoffprojetcsharp.md).
+
+
 Ce programme est fait sous licence du CPNV, toute copie du projet ou une partie de celui-ci doit être demandée au propriétaire de la licence.
