@@ -9,3 +9,6 @@ Pour mettre en place la base de donnée, exécutez les scripts SQL suivants :
 
 [Script SQL - Create User](https://github.com/Havachi/CPNV_ProjetC-_ARI-DCT/blob/master/Script/CreateUser.sql)
 
+## Exécutable
+
+Vous trouverez l'exécutable à cette adresse :
