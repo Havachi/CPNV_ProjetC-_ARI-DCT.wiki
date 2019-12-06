@@ -76,12 +76,24 @@ Afficher un message d'avertissement quand la connexion avec la DB n'est plus ét
 
 Nous avons mis de côté cet objectif, ne voyant comment l'implémenter et par nécessité de temps sur les autres priorités.
 
-## Sprint Review
+## Sprint Retrospective
 Ce chapitre fait office de récapitulatif du sprint 1, mettant en avant les points fort du groupe et les possibilités d'amélioration, suivi d'une brève conclusion qui va achever cette documentation.
 Les points fort du groupes : 
-
+* Bonne communication au sein du groupe
+* Bonne documentation de code et travail fait
+* Bonne symbiose des membres
+* Travail même hors des heurs de cours
+* Bonne répartition des tâches (Vue|Model)
+* On est au taquet !
 
 Les possibilités d'amélioration au sein du groupe : 
-
+* Mauvaise coordination au début du projet
+* Pas de coordination sur les noms de variable et la langue du code
+* Tout les commits dans Master
+* Nom de commit non défini (fr-en)
+* On utilise pas assez IceScrum
+* On est pas assez au taquet !
 
 Conclusion de ce premier sprint : 
+Globalement satisfait du premier sprint, bien passé dans l'ensemble sans de gros accrocs.
+Motivés pour la suite !
