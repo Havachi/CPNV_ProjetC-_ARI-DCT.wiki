@@ -18,3 +18,9 @@ Objectifs (Discussion avec le PO):
  * Message d'erreur lors de la déconnexion avec la DB
 
 https://cloud.icescrum.com/p/ARIDCT/#/taskBoard/143383
+
+## Réalisation du projet
+
+### Objectif review
+
+## Sprint Retrospective
