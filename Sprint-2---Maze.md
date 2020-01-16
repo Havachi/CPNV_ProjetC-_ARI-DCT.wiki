@@ -18,14 +18,21 @@ Objectifs (Discussion avec le PO):
  * Message d'erreur lors de la déconnexion avec la DB
 
 Objectifs du sprint 2 : 
-* Génération du labyrinthe : Pouvoir générer un labyrinthe de façon procédurale et aléatoire
-* Carte du labyrinthe : Pouvoir afficher la carte du labyrinthe généré
-* Mouvements : Pouvoir se déplacer dans le labyrinthe
-
+* Génération du labyrinthe 
+ * Génération d'un labyrinthe de façon procédurale
+ * Le labyrinthe doit être différent à chaque partie
+* Interface du jeu
+ * Interface d'aide au joueur via le menu
+ * Affichage de la carte
+* Mouvements
+ * Pouvoir se déplacer dans le labyrinthe
   
 https://cloud.icescrum.com/p/ARIDCT/#/taskBoard/143383
 
 ## Réalisation du projet
+Pour la réalisation de ce sprint, nous avons planifiés comment faire l'interface du jeu : 
+![Interface jeu](https://github.com/Havachi/CPNV_ProjetC-_ARI-DCT/blob/master/Project%20Documentations/Maquette%20interface%20-%20Jeu.png)
+
 
 ### Objectif review
 
