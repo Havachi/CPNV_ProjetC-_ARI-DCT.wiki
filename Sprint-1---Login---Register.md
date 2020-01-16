@@ -94,6 +94,12 @@ Les possibilités d'amélioration au sein du groupe :
 * On utilise pas assez IceScrum
 * On est pas assez au taquet !
 
+Les objectifs pour le sprint 2 sont : 
+* Mettre l'interface en Français
+* Boutons du menu à désactiver
+* Gestion des exceptions buguée à retravailler
+
+
 Conclusion de ce premier sprint : 
 Globalement satisfait du premier sprint, bien passé dans l'ensemble sans de gros accrocs.
 Motivés pour la suite !
