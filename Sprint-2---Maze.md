@@ -17,6 +17,12 @@ Objectifs (Discussion avec le PO):
  * Mot de passe "smart"
  * Message d'erreur lors de la déconnexion avec la DB
 
+Objectifs du sprint 2 : 
+* Génération du labyrinthe : Pouvoir générer un labyrinthe de façon procédurale et aléatoire
+* Carte du labyrinthe : Pouvoir afficher la carte du labyrinthe généré
+* Mouvements : Pouvoir se déplacer dans le labyrinthe
+
+  
 https://cloud.icescrum.com/p/ARIDCT/#/taskBoard/143383
 
 ## Réalisation du projet
