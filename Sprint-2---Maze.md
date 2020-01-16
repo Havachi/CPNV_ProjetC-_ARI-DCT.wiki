@@ -33,7 +33,14 @@ https://cloud.icescrum.com/p/ARIDCT/#/taskBoard/143383
 Pour la réalisation de ce sprint, nous avons planifiés comment faire l'interface du jeu : 
 ![Interface jeu](https://github.com/Havachi/CPNV_ProjetC-_ARI-DCT/blob/master/Project%20Documentations/Maquette%20interface%20-%20Jeu.png)
 
+Dans le cadre de la mise en place de l'interface graphique, nous avons utilisé des PictureBox. Dans l'idée, nous chargeons les images en fonction du besoin. 
+Nous avons choisi une dimension de 1280x720 pour le jeu, 600x600 pour la carte et 1280x300 pour l'inventaire.
+
+Les mouvements seront représenté sous forme d'écouteur de touche (KeyListener), en fonction de la situation du joueur, appuyer sur une touche aura un effet différent permettant d'avoir des touches dans la logique des joueurs. Dans le cas d'un déplacement du joueur, le jeu va demander quel type de case se trouve à côté du joueur et quelle orientation elle a, avant de charger la photo (fait main) correspondante.
+
+La génération du labyrinthe se fais lors du chargement du FormGame, avant son affichage. Le labyrinthe ne peut pas être aléatoire, car cela peut créer un labyrinthe qui ne peut être fini. Nous devons donc opter pour créer des patterns, des schémas qui serviront de support à la génération.
 
 ### Objectif review
+
 
 ## Sprint Retrospective
