@@ -41,6 +41,16 @@ Les mouvements seront représenté sous forme d'écouteur de touche (KeyListener
 La génération du labyrinthe se fais lors du chargement du FormGame, avant son affichage. Le labyrinthe ne peut pas être aléatoire, car cela peut créer un labyrinthe qui ne peut être fini. Nous devons donc opter pour créer des patterns, des schémas qui serviront de support à la génération.
 
 ### Objectif review
+Les objectifs venant du sprint 1  n'ont pas été effectué durant ce sprint. il s'agit des objectifs suivant : 
+* Protection de données : 
+ * Mot de passe "smart"
+ * Message d'erreur lors de la déconnexion avec la DB
+
+Les autres exigences du PO ont été résolu lors du commit "Hotfixe".
+
+* Génération du labyrinthe 
+ * Génération d'un labyrinthe de façon procédurale
+la génération procédurale 
 
 
 ## Sprint Retrospective
