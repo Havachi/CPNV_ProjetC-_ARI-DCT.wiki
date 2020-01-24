@@ -11,6 +11,7 @@ Les rencontres faites avec le chef de projet doivent être résumées dans ces s
 
 Condition de projet : Le premier sprint doit contenir un Login / Register et une base de donnée (MySQL ou SQLLite)
 [BitBucket - Objectifs imposé](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Sprint01RegisterLogin.md)
+Nous avons décidé de choisir une base de donnée centralisée sur MySQL, car déjà utilisé lors de modules précédents.
 
 Les conditions concernant les rendus ou organisation se trouvent dans ce [lien](https://bitbucket.org/NGY_CPNV/projetcsharp_2019_2020/wiki/Kickoffprojetcsharp.md).
 
