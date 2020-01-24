@@ -36,4 +36,4 @@ La vérification se fait avec le test d'un pixel aux coordonnées X qui doit avo
 
 Voici le diagramme de séquence qui montre le passage entre FormGame et InventoryManagement pour transiter les données : 
 
-
+![ Diagramme de séquence - InventoryManagement](https://github.com/Havachi/CPNV_ProjetC-_ARI-DCT/blob/master/Project%20Documentations/InventoryManagement.PNG)
