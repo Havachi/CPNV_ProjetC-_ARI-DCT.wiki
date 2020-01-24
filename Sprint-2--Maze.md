@@ -1,4 +1,3 @@
-# Introduction
 ## Description du sprint 2
 Le sprint 2 est un sprint avec un sujet libre choisi par les participants et accepté par le PO.
 
