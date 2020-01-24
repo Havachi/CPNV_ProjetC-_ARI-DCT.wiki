@@ -50,6 +50,3 @@ Les autres exigences du PO ont été résolu lors du commit "Hotfixe".
 * Génération du labyrinthe 
  * Génération d'un labyrinthe de façon procédurale
 la génération procédurale 
-
-
-## Sprint Retrospective
